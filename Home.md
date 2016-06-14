@@ -64,3 +64,20 @@ The .Tournament files are simply XML, and can be opened in any text editor. The 
     ...
 </TournamentPlayers>
 ```
+
+### Matches
+
+```xml
+<Matches>
+    <TournMatch>
+        <Player>9999000000</Player>
+        <Player>9999000002</Player>
+        <Round>1</Round>
+        <Status>Winner</Status>
+        <Table>1</Table>
+        <Winner>9999000000</Winner>
+        <PlayoffMatch>False</PlayoffMatch>
+    </TournMatch>
+    ...
+</Matches>
+```
