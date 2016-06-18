@@ -40,6 +40,26 @@ The .Tournament files are simply XML, and can be opened in any text editor. The 
 </Tournament>
 ```
 
+* **Name**: The name of the tournament
+* **ID**: The ID of the tournament. When uploading to COSSY, this is provided by Konami and must be changed to match.
+* **TournamentStyleCode**: unknown
+* **StructureCode**: unknown
+* **EventTypeCode**: The type of event (local, regional, etc.). Will provide a full list later.
+* **PlayerStructure**: unknown
+* **ReferenceDateTime**: Unknown, I have never seen anything other than the date 2003-01-02.
+* **Date**: The date of the tournament (YYYY-MM-DD)
+* **Time**: The starting time of the tournament (HH:MM)
+* **CurrentRound**: The current round of the tournament
+* **TableOffset**: unknown
+* **PlayoffRound**: The round playoffs begin. A zero means there is no playoff round.
+* **SoftwareVersion**: Version of KTS used.
+* **Finalized**: If the results have been finalised or not
+* **Staff**: List of staff working at the event, such as judges. See [Staff](https://github.com/kirbyUK/challonge2kts/wiki/Staff/).
+* **PenaltyList**: A list of penalties given at the event. No penalties is represented with an empty tag. Currently unknown how penalties are represented.
+* **Location**: Location of the event. See [Location](https://github.com/kirbyUK/challonge2kts/wiki/Location/).
+* **TournamentPlayers**: List of players within the tournament, including things such as ranks and drops. See [TournamentPlayers](https://github.com/kirbyUK/challonge2kts/wiki/TournamentPlayers/).
+* **Matches**: The list of matches played. See [Matches](https://github.com/kirbyUK/challonge2kts/wiki/Matches/).
+
 ### TournamentPlayers
 
 ```xml
