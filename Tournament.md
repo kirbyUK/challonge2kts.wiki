@@ -36,15 +36,15 @@ This object represents the entire tournament and makes up the entire document (a
 
 * **Name**: The name of the tournament
 * **ID**: The ID of the tournament. When uploading to COSSY, this is provided by Konami and must be changed to match.
-* **TournamentStyleCode**: unknown
-* **StructureCode**: unknown
+* **TournamentStyleCode**: The format used (advanced, traditional, sealed, etc.). Will provide a full list later.
+* **StructureCode**: Swiss or single elimination
 * **EventTypeCode**: The type of event (local, regional, etc.). Will provide a full list later.
 * **PlayerStructure**: unknown
 * **ReferenceDateTime**: Unknown, I have never seen anything other than the date 2003-01-02.
 * **Date**: The date of the tournament (YYYY-MM-DD)
 * **Time**: The starting time of the tournament (HH:MM)
 * **CurrentRound**: The current round of the tournament
-* **TableOffset**: unknown
+* **TableOffset**: The offset to start table numbering at, for theoretically running multiple events in the same space.
 * **PlayoffRound**: The round playoffs begin. A zero means there is no playoff round.
 * **SoftwareVersion**: Version of KTS used.
 * **Finalized**: If the results have been finalised or not
